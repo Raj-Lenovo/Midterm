@@ -1,0 +1,123 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+[data-bs-theme=dark] body {
+  background-color: #1b1f23;
+  color: #ffffff;
+}
+
+[data-bs-theme=dark] .light-gray-header {
+  background-color: #2d3136;
+  color: #ffffff;
+}
+
+[data-bs-theme=dark] .input-box {
+  background-color: #2d3136;
+  color: #ffffff;
+  border: 1px solid #555;
+  padding: 14px;
+  border-radius: 6px;
+  width: 95%;
+  font-size: 1.2rem;
+}
+
+[data-bs-theme=dark] .output-screen {
+  background-color: #4b3b00;
+  color: #ffffff;
+  border-radius: 10px;
+  min-height: 130px;
+  width: 95%;
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[data-bs-theme=dark] footer {
+  background-color: #2d3136;
+  color: #ffffff;
+}
+
+[data-bs-theme=dark] .btn-secondary {
+  background-color: #444;
+  border: none;
+}
+
+[data-bs-theme=light] body {
+  background-color: #f8f9fa;
+  color: #000;
+}
+
+[data-bs-theme=light] .light-gray-header {
+  background-color: #e8e8e8;
+  color: #000;
+}
+
+[data-bs-theme=light] .input-box {
+  background-color: #ffffff;
+  color: #000;
+  border: 1px solid #ccc;
+  padding: 14px;
+  border-radius: 6px;
+  width: 95%;
+  font-size: 1.2rem;
+}
+
+[data-bs-theme=light] .output-screen {
+  background-color: #fff3cd;
+  color: #000;
+  border-radius: 10px;
+  min-height: 130px;
+  width: 95%;
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[data-bs-theme=light] footer {
+  background-color: #e8e8e8;
+  color: #000;
+}
+
+[data-bs-theme=light] .btn-secondary {
+  background-color: #555;
+  color: #fff;
+  border: none;
+}
+
+.light-gray-header {
+  padding: 10px;
+}
+
+a {
+  color: orange;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.btn {
+  border-radius: 5px;
+}
+
+main {
+  margin-top: 30px;
+}
+
+.factorial-text {
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.enter-btn {
+  margin-top: 10px;
+}
+
+/*# sourceMappingURL=style.css.map */
